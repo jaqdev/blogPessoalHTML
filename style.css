@@ -23,3 +23,14 @@ h2 {
     color:black;
     justify-content: center;
 }
+/*estilizando formulario*/
+#formulario {
+    background-image: url(./assets/download.png) ;
+}
+
+#box_form {
+    border:solid black;
+    align-items: center;
+    padding-left:50% ;
+    padding-right:40%;
+}
